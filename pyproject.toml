@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling==1.27.0"]
+requires = ["hatchling==1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
@@ -30,7 +30,7 @@ motifshift = "motifshift.run_all:main"
 motifshift-verify = "motifshift.verify_outputs:main"
 
 [dependency-groups]
-dev = ["pytest>=8,<10", "pytest-cov>=6,<8", "ruff>=0.11,<1", "build>=1.2,<2", "hatchling==1.27.0"]
+dev = ["pytest>=8,<10", "pytest-cov>=6,<8", "ruff>=0.11,<1", "build>=1.2,<2", "hatchling==1.33.0"]
 
 [tool.hatch.version]
 path = "motifshift/__init__.py"
